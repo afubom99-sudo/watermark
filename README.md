@@ -37,7 +37,7 @@ The app allows you to:
 Install the required Python packages:
 
 ```bash
-pip install streamlit pillow
+pip install -r requirements.txt
 ```
 
 ## Run the app
